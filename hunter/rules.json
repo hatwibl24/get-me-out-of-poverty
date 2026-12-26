@@ -1,0 +1,15 @@
+{
+  "_help": "Change anything here. No code needed. The script re-reads this file on every round.",
+  "min_pay_usd": 100,
+  "min_fair_share_usd": 20,
+  "max_entries_or_bids": 40,
+  "max_entry_fee_usd": 0,
+  "min_hours_left": 12,
+  "max_job_age_days": 4,
+  "my_regions": ["global"],
+  "job_searches": ["desktop pet", "electron", "desktop mascot", "react", "supabase", "python automation", "web scraping", "chrome extension", "api integration", "ai agent", "ai chatbot", "bug fix", "landing page", "macos app"],
+  "want_words": ["electron", "desktop app", "desktop application", "desktop pet", "mascot", "macos", "automation", "automate", "javascript", "typescript", "node.js", "nodejs", "react", "supabase", "python", "ai agent", "chatbot", "chrome extension", "browser extension", "scraper", "scraping", "api integration", "bug fix", "fix bugs", "web app", "website", "landing page"],
+  "need_one_want_word": true,
+  "never_words": ["marketing", "promote", "followers", "influencer", "engagement", "organic views", "social media manager", "cold calling", "commission only", "film yourself", "on camera", "tiktok video", "ugc", "referral", "sales", "closer", "commission", "commission-based", "lead generation", "client leads", "bookkeeping", "translation", "translator", "betting", "gambling", "casino", "adult", "business development", "partnership", "on-site", "onsite", "in person", "technician", "exam", "assignment", "homework", "thesis", "captcha", "fake reviews", "hand-drawn only", "no ai-generated", "reverse engineering", "game cheat", "aimbot"],
+  "scam_words": ["registration fee", "training fee", "security deposit", "pay to start", "upfront fee", "contact me on telegram", "contact on telegram", "contact me on whatsapp", "rent your account", "use your account", "receive payments on behalf", "gift card", "seed phrase", "private key"]
+}
